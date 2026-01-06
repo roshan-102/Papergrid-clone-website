@@ -1,0 +1,544 @@
+/* css reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+:root {
+  --font-primary: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+}
+/* global styles */
+ul li {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: #ffffff;
+}
+
+/* Anocument */
+.top-sec {
+  background: #0f0f0f;
+  color: #ffffff;
+  font-family: var(--font-primary);
+  padding: 10px 0;
+  text-align: center;
+}
+.top-sec span {
+  letter-spacing: 1.5px;
+  font-size: 11px;
+}
+
+/* header */
+header {
+  width: 100%;
+  background: #121212;
+  position: sticky;
+  top: 0;
+}
+.burger-menu {
+  display: none;
+}
+.line {
+  width: 1.5rem;
+  height: 0.1rem;
+  background: #ffffff;
+  border-radius: 1px;
+  margin: 0.5rem 0;
+  cursor: pointer;
+}
+.container-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  padding: 24px 150px;
+}
+.logo img {
+  height: auto;
+  width: 120px;
+}
+.left {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+.left ul {
+  display: flex;
+  gap: 1.2rem;
+}
+.left ul li {
+  font-size: 15px;
+  font-family: var(--font-primary);
+  font-weight: 400;
+  position: relative;
+}
+.left ul li a {
+  color: rgba(255, 255, 255, 0.6);
+}
+.left ul li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: #ffffff;
+  transition: width 0.3s ease;
+}
+.left a.active {
+  color: #ffffff;
+}
+.left a:hover {
+  color: #ffffff;
+}
+.left a:hover::after {
+  width: 100%;
+}
+.left li.active a::after {
+  width: 100%;
+  left: 0;
+}
+.box-icon i {
+  color: #ffffff;
+  margin: 0 10px;
+  font-size: 25px;
+  transition: 0.4s ease-in-out;
+}
+.box-icon i:hover {
+  scale: 1.1;
+}
+/* SECTION 1 box-containers*/
+.product {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 0 60px;
+}
+.card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card img {
+  width: 330px;
+}
+/* section 2 about */
+.about {
+  display: flex;
+  align-items: flex-start;
+  padding: 40px 160px;
+  gap: 80px;
+}
+.about-image {
+  width: 350px;
+  height: 480px;
+}
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.content {
+  line-height: 2.2;
+  margin-top: 40px;
+}
+.content h2 {
+  font-family: "system_ui", -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-weight: 400;
+  font-style: normal;
+  color: #121212;
+  letter-spacing: 1px;
+  font-size: 24px;
+}
+.content p {
+  font-family: "system_ui", -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 1rem;
+  letter-spacing: 1px;
+  color: #6b6b6b;
+}
+.btn {
+  margin-top: 19px;
+  padding: 14px 30px;
+  background: #121212;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
+/* footer */
+.footer {
+  background: #0f0f0f;
+}
+.contact {
+  text-align: center;
+
+  padding: 40px;
+  font-family: "system_ui", -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+.title {
+  color: #fff;
+  margin-bottom: 15px;
+  font-size: 17px;
+}
+
+.underline-text {
+  display: inline-block;
+  color: rgba(255, 255, 255, 0.6);
+  text-decoration: none;
+  border-bottom: 1px solid #fff;
+  margin: 6px 0;
+  padding-bottom: 3px;
+  transition: transform 0.4s ease;
+}
+.underline-text:hover {
+  color: #fff;
+}
+.inst i {
+  margin-top: 30px;
+  font-size: 20px;
+  transition: transform 0.3s ease-in;
+}
+.inst i:hover {
+  transform: scale(1.1);
+}
+.footer-bottom {
+  padding: 40px 90px;
+  border-top: 1px solid #1f1f1f;
+  font-size: 14px;
+  color: #888;
+  align-items: center;
+  justify-content: flex-start;
+  display: flex;
+}
+.set {
+  margin-left: 40px;
+  font-family: "system_ui", -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 11px;
+  font-weight: 600;
+}
+.footer-bottom a {
+  color: #888;
+  text-decoration: none;
+  margin: 0 2px;
+  text-align: center;
+  margin: 0 15px;
+}
+
+/*------------------------------ sproduct.html ---------------------------- */
+.product-details{
+  display: flex;
+  padding: 30px 120px;
+  gap: 60px;
+  align-items: flex-start;
+ 
+}
+.main-img img{
+  max-width: 720px;
+  height: auto;
+  display: block;
+}
+.product-gallerys{
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  
+}
+.cards img{
+  display: flex;
+  flex-wrap: wrap;
+  width: 330px;
+  cursor: pointer;
+  padding: 10px 0;
+}
+.rights {
+  width: 100%;
+  max-width: 420px;
+  flex-shrink: 0; 
+  
+  
+}
+.brand {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #666;
+  margin-bottom: 14px;
+}
+
+.ck {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.titles {
+  font-size: 38px;
+  font-weight: 400;
+  margin-bottom: 18px;
+}
+
+.price {
+  font-size: 18px;
+  margin-bottom: 35px;
+}
+
+/* FORM */
+.field {
+  margin-bottom: 26px;
+  font-family: "system_ui", -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  color: #666;;
+}
+
+.field label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+select {
+  width: 60%;
+  padding: 16px;
+  border: 1px solid #999;
+  background: transparent;
+  color: #666;
+}
+
+/* QUANTITY */
+.quantity {
+  display: flex;
+  width: 130px;
+  border: 1px solid #999;
+}
+
+.quantity button {
+  width: 40px;
+  border: none;
+  background: none;
+  font-size: 18px;
+}
+
+.quantity span {
+  flex: 1;
+  text-align: center;
+  line-height: 44px;
+}
+
+/* BUTTONS */
+.add-cart {
+  width: 100%;
+  padding: 18px;
+  border: 1px solid #000;
+  background: #fff;
+  margin-bottom: 18px;
+}
+
+.buy-now {
+  width: 100%;
+  padding: 18px;
+  background: #000;
+  color: #fff;
+  border: none;
+}
+.box-content{
+  margin-top: 40px;
+  line-height: 2rem;
+  font-family: "system_ui", -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+.box-content p{
+  color: #666;
+  font-size: 15px;
+  letter-spacing: 1px;
+  font-size: 600;
+}
+.box-content span{
+  color: #121212;
+  font-size: 24px;
+}
+.share{
+  margin-top: 40px;
+  position: relative;
+  color: #0f0f0f;
+}
+.shares{
+  position: absolute;
+  right: 382px;
+  display: flex;
+  gap: 8px;
+  font-family: "system_ui", -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 14px;
+  font-weight: 600;
+}
+.last-bottom{
+  margin-top: 30px;
+
+}
+.array{
+   margin-right: 75px;
+  
+}
+.last-bottom h2{
+  margin-left: 160px;
+}
+/* MEDIA QUERY STYLES */
+
+/* header section */
+@media only screen and (max-width: 853px) {
+  .burger-menu {
+    display: block;
+  }
+  .left ul {
+    display: none;
+  }
+  .container-nav {
+    padding: 16px 20px;
+  }
+  .logo img {
+    display: block;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 22px;
+  }
+  .right .box-icon .bx-user {
+    display: none;
+  }
+
+  /* section styling */
+  .card img {
+    width: 175px;
+  }
+  .product {
+    margin-top: 25px;
+    gap: 0.5rem;
+    padding: 0 10px;
+  }
+  /* about section styles */
+  .about {
+    flex-direction: column;
+    padding: 30px 18px;
+    gap: 30px;
+    align-items: center;
+  }
+  .about-image {
+    width: 100%;
+    height: 480px;
+  }
+  .content {
+    margin-top: 0px;
+    text-align: center;
+  }
+  .content h2 {
+    font-size: 19px;
+    letter-spacing: 2px;
+  }
+  .content p {
+    font-size: 18px;
+    color: #6b6b6b;
+  }
+  .btn {
+    padding: 20px auto;
+  }
+  /* footer */
+  .footer-bottom {
+    padding: 10px 4px;
+    display: flex;
+    justify-content: flex-start;
+  }
+  .set {
+    margin-left: 20px;
+    font-size: 5px;
+  }
+  .footer-bottom a,
+  p {
+    margin: 0 1.5px;
+  }
+  .product-gallerys{
+    display: none;
+  }
+  .product-details{
+    flex-direction: column;
+    padding: 20px 12px;
+  
+  }
+  .main-img img{
+  width: 320px;
+ 
+  }
+  .add-cart {
+  width: 100%;
+  padding: 18px;
+  border: 1px solid #000;
+  background: #fff;
+  margin-bottom: 18px;
+  margin-left: 20px;
+}
+
+.buy-now {
+  width: 100%;
+  padding: 18px;
+  background: #000;
+  color: #fff;
+  border: none;
+  margin-left: 20px;
+}
+.box-content{
+  margin-top: 30px;
+  line-height: 2rem;
+  font-family: "system_ui", -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  width: 100%;
+  margin-left: 20px;
+}
+.box-content p{
+  color: #666;
+  font-size: 16px;
+  letter-spacing: none;
+  width: 100%;
+  
+}
+.box-content span{
+  color: #121212;
+  font-size: 15px;
+}
+.rights{
+  width: 100%;
+  max-width: 320px;
+}
+.field{
+  padding: 0 20px;
+}
+select{
+  width: 90%;
+}
+.ck{
+  margin-left: 20px;
+}
+.rights h1{
+  font-size: 34px;
+}
+
+}
